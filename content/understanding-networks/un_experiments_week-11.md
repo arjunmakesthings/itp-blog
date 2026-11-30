@@ -33,3 +33,5 @@ this is what i built:
 it's a 'true-randomness' generator, using a floating pin on an esp-32 being read at a high analog-read resolution. 
 
 ![[true-randomness.mp4]]
+
+thought of this while ga-ing for [[daniel shiffman]] in [[ga_ima_creative-computing_log]], as he explained [random.org](https://www.random.org/).
