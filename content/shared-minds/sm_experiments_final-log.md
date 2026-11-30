@@ -65,4 +65,19 @@ here's a prototype:
 
 ![[IMG_8786.mp4]]
 
+---
+
+# 261129: 
+i think it's super difficult to do something in physical space that involves many people, and i see why people take the easy way out and do it so that people can 'connect' over a computer. 
+
+made a prototype:
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EPoje3O-NpY?si=9jIzYUvgnaaN3Hs4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+test with [[tunapee]]: 
+
+![[test.mp4]]
+
+---
+
 
