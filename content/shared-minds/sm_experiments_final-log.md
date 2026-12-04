@@ -80,4 +80,27 @@ test with [[tunapee]]:
 
 ---
 
+after a bunch of testing, and trying to find space to execute my old idea, i realized it won't work. it needs a big space (and tall) and i need a bunch of equipment. and darkness. all of which are not possible to do at itp, unless you book the media commons (which are booked out). 
+
+did some rethinking on paper. 
+
+i am interested in connecting people in passing. and to spark unexpected connection. so i limited myself to the floor. there may be more people on the floor that have similar interests as mine, but i just haven't spoken to them. and same may be the case for many others. as students in art school, we can bond over artists whose work we like. 
+
+---
+
+documentation ask: 
+
+> Doing this well will really serve you in the future when you are trying to show people your talents.
+> 
+> A short description of what it is.
+> 
+> A short description of why you made it.
+> 
+> Provide a link to the project working.
+> 
+> Add screen grabs and videos for a demo.
+> 
+>  A short description of how it works.
+>  
+>  Add your code for people around the world who want to do similar things.
 

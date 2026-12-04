@@ -32,3 +32,9 @@ with music:
 
 ![[Screen Recording 2026-12-03 at 23.24.33.mp4]]
 
+---
+
+mapping narrative to soundtracks: 
+
+![[Screen Recording 2026-12-04 at 00.47.02.mp4]]
+
