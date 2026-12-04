@@ -5,7 +5,7 @@ tags:
 noteOrder: "300"
 draft: "false"
 ---
-z### what: 
+### what: 
 the idea is to build a community-synth-wall, that can be operated with breadboard-audio-circuits. 
 
 ### why: 

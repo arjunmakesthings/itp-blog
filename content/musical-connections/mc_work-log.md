@@ -20,4 +20,15 @@ finished the citi module so that i could be added to the irb.
 
 ---
 
+think of the space as a 3-dimensional space. 
+
+![[IMG_8812.webp|533]]
+
+movement debug test:
+
+![[Screen Recording 2026-12-03 at 23.11.45.mp4]]
+
+with music:
+
+![[Screen Recording 2026-12-03 at 23.24.33.mp4]]
 

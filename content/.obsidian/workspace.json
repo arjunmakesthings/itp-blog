@@ -130,6 +130,48 @@
             }
           },
           {
+            "id": "c4e945fcec6e11f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "sound-studio/ss_final-log.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ss_final-log"
+            }
+          },
+          {
+            "id": "16b5f87b0e3042c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "musical-connections/mc_work-log.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mc_work-log"
+            }
+          },
+          {
+            "id": "23b20ee7baaa17bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "analog synth build.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "analog synth build"
+            }
+          },
+          {
             "id": "a5f93c4cf73ce28e",
             "type": "leaf",
             "state": {
@@ -144,7 +186,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -351,13 +393,19 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "b20de5a8400b1966",
+  "active": "16b5f87b0e3042c5",
   "lastOpenFiles": [
-    "understanding-networks/index.md",
+    "z_images/Screen Recording 2026-12-03 at 23.24.33.mp4",
+    "z_images/IMG_8812.webp",
+    "z_images/Screen Recording 2026-12-03 at 23.11.45.mp4",
+    "sound-studio/ss_final-log.md",
+    "resources & tools/sandbox password.md",
+    "analog synth build.md",
+    "shared-minds/index.md",
     "understanding-networks/un_experiments_week-11.md",
+    "understanding-networks/index.md",
     "z_images/true-randomness.mp4",
     "z_images/Screenshot 2026-11-30 at 15.01.28.webp",
-    "resources & tools/sandbox password.md",
     "musical-connections/mc_work-log.md",
     "z_images/Screenshot 2026-11-30 at 13.58.11.webp",
     "the point.md",
@@ -372,7 +420,6 @@
     "terms & concepts/implicit vs explicit functions.md",
     "z_images/Screen Recording 2026-11-29 at 23.24.18.mp4",
     "z_images/Screenshot 2026-11-29 at 22.04.12.webp",
-    "shared-minds/index.md",
     "terms & concepts/bitwise operations.md",
     "z_images/Screenshot 2026-11-28 at 18.11.52.webp",
     "z_images/Screenshot 2026-11-28 at 17.30.52.webp",
@@ -387,17 +434,13 @@
     "thesis/do not intellectualize it.md",
     "computer-graphics/cg_experiments_week-11.md",
     "people/cody.md",
-    "applications/index.md",
-    "terms & concepts/handmade websites.md",
     "z_images/IMG_8778.webp",
     "z_images/IMG_8786.mp4",
-    "z_images/IMG_8781.webp",
     "z_images/ny-city.mp4",
     "z_images/4xspeed_261121_720.mp4",
     "z_images/freq-detection.mp4",
     "z_images/temp_thesis-alumni-chats (1).pdf",
     "z_images/temp_thesis-alumni-chats.pdf",
-    "z_images/Screen Recording 2026-11-16 at 15.01.53.mp4",
     "Untitled.canvas",
     "damp vision finding canvas.canvas",
     "artists i look up to and why.canvas",
