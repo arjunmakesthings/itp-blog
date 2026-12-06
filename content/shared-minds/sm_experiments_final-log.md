@@ -104,3 +104,16 @@ documentation ask:
 >  
 >  Add your code for people around the world who want to do similar things.
 
+---
+
+# reflections (261205 / 1856): 
+i hated working on this assignment. this time last year, i programmed me, my father & our neurons (with a similar technical problem), and loved working long nights on it. 
+
+this one sucked — i was pressing enter in a classroom during the nights. 
+
+---
+
+# working: 
+
+![[IMG_8837.mp4]]
+
