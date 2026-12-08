@@ -30,13 +30,24 @@ i don't think i have the right kind of aptitude — the one to find out cyberse
 
 ---
 
-i'm glad we were also conversant about the design of the networked-world. hearing opinions — for example like [[cody]]'s, [[guy]]'s & [[seungmin]]'s — showed me how other designers / engineers (designeers?) operate. i realized how difficult it us to perhaps get a unanimous ethical stance, and maybe that is why there are designers who voluntarily design exploitative interfaces [^3]. 
+i'm glad we were also conversant about the design of the networked-world. hearing opinions — for example like [[cody]]'s, [[guy]]'s & [[seungmin]]'s — showed me how other designers / engineers (designeers?) operate. i realized how difficult it is for us to perhaps get a unanimous ethical stance, and maybe that is why there are designeers who voluntarily design exploitative interfaces [^3]. 
+
+i think the point of a good education is not for the educator to force their stance(s) on us, but to enable us to make sound decisions in the future. we had moments of this in class, but i wonder if these moments will stay with us when we're actually in those rooms making decisions that could affect the lives of many. 
 
 ---
 
+the last bit of my thoughts on this class go towards lower-level programming. i experienced this with [[recurse-center/index|recurse-center]] in the summer, and [[computer-graphics/index|computer-graphics]] this semester — my spirit to dive deeper into the lower levels of computation is reinvigorated, and i'm more empowered by my ability to also do the hardware. this holds true for networks as well. 
 
+i didn't have much time this semester to dive deep, but that's okay — i was prepared for this. like i wrote before, i know enough to be able to use or explore this in the future, and that's what i needed from this class — to get comfortable & familiar with the basics. 
 
+i wish to explore more networks stuff in the future; to dig more; with the hope of finding something interesting eventually. 
 
+---
+
+side note: first merge onto a hardware library (esp32 core): 
+![[arduino esp32 bug report.webp]]
+ 
+ # working notes: 
 
 stock: 
 - see internet under jay street -> invisible infrastrcutre to visible infra

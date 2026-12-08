@@ -202,7 +202,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 254.18838500976562
+    "width": 254.18838500976562,
+    "collapsed": true
   },
   "right": {
     "id": "9cae2ce350fe3f78",
@@ -348,6 +349,7 @@
   },
   "active": "aff9cbc7daddd3fe",
   "lastOpenFiles": [
+    "z_images/arduino esp32 bug report.webp",
     "understanding-networks/index.md",
     "people/seungmin.md",
     "understanding-networks/un_final.md",
@@ -375,7 +377,6 @@
     "computer-graphics/index.md",
     "prototyping-electronic-devices/class-11.md",
     "prototyping-electronic-devices/index.md",
-    "shared-minds/index.md",
     "z_images/Screen Recording 2026-12-04 at 00.47.02.mp4",
     "z_images/Screen Recording 2026-12-03 at 23.24.33.mp4",
     "z_images/IMG_8812.webp",
