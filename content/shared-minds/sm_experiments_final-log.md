@@ -140,4 +140,4 @@ set up:
 
 debug view: 
 
-![[tracking-debug.jpg]]
+![[tracking-debug.webp]]
