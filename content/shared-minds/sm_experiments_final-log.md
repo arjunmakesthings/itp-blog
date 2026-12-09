@@ -117,4 +117,27 @@ this one sucked — i was pressing enter in a classroom during the nights.
 
 ![[IMG_8837.mp4]]
 
+---
 
+# final media: 
+
+video: 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1uvfrXZQZK8?si=QJDryWEL2cyUPe5c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+images: 
+
+![[img-1.webp]]
+
+
+![[img-4.webp]]
+
+set up: 
+
+![[img-2.webp]]
+
+![[img-3.webp]]
+
+debug view: 
+
+![[tracking-debug.jpg]]

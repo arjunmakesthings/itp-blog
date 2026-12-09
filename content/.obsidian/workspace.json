@@ -56,91 +56,21 @@
             }
           },
           {
-            "id": "5503829cf3dc8305",
+            "id": "d9809f0589d51660",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "brainwrite_261204.md",
+                "file": "shared-minds/sm_experiments_final-log.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "brainwrite_261204"
-            }
-          },
-          {
-            "id": "aff9cbc7daddd3fe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "computer-graphics/cg_experiments_week-13.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "cg_experiments_week-13"
-            }
-          },
-          {
-            "id": "7db57fbc93471293",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "understanding-networks/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "6a9b6f147a007ab4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "understanding-networks/field-trip.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "field-trip"
-            }
-          },
-          {
-            "id": "1bcd9f105ba8a7bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "understanding-networks/un_experiments_week-3.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "un_experiments_week-3"
-            }
-          },
-          {
-            "id": "92f0f7595064f025",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "understanding-networks/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
+              "title": "sm_experiments_final-log"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -328,7 +258,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -345,8 +276,19 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "aff9cbc7daddd3fe",
+  "active": "d9809f0589d51660",
   "lastOpenFiles": [
+    "z_images/tracking-debug.jpg",
+    "z_images/img-3.webp",
+    "z_images/img-2.webp",
+    "z_images/img-4.webp",
+    "z_images/img-1.webp",
+    "musical-connections/mc_work-log.md",
+    "brainwrite_261204.md",
+    "understanding-networks/index.md",
+    "understanding-networks/un_experiments_week-3.md",
+    "understanding-networks/field-trip.md",
+    "computer-graphics/cg_experiments_week-13.md",
     "z_images/Screen Recording 2026-12-08 at 23.43.17.mp4",
     "understanding-networks/un_experiments_week-6.md",
     "understanding-networks/un_experiments_week-9.md",
@@ -357,25 +299,19 @@
     "understanding-networks/un_class-14.md",
     "understanding-networks/un_final.md",
     "z_images/arduino esp32 bug report.webp",
-    "understanding-networks/index.md",
     "people/seungmin.md",
     "people/ben kallus.md",
-    "brainwrite_261204.md",
-    "understanding-networks/field-trip.md",
     "resources & tools/sandbox password.md",
     "shared-minds/sm_experiments_final-log.md",
     "z_images/IMG_8837.mp4",
     "people/hunter-newby.md",
-    "understanding-networks/un_experiments_week-3.md",
     "emptiness.md",
-    "musical-connections/mc_work-log.md",
     "feeling stupid.md",
     "people/elie.md",
     "people/tochi.md",
     "thesis/post 1-minute-presentation.md",
     "z_images/4c536095-184e-4916-82fb-3a96eb384026.jpg",
     "notes from the pollock & krasner exhibit, visit-2.md",
-    "prototyping-electronic-devices/ped_final-log.md",
     "z_images/Screen Recording 2026-12-04 at 00.47.02.mp4",
     "z_images/Screen Recording 2026-12-03 at 23.24.33.mp4",
     "z_images/IMG_8812.webp",
@@ -384,15 +320,10 @@
     "z_images/Screenshot 2026-11-30 at 15.01.28.webp",
     "z_images/Screenshot 2026-11-30 at 13.58.11.webp",
     "z_images/IMG_8798.webp",
-    "z_images/IMG_8799.webp",
     "z_images/test.mp4",
     "z_images/Screen Recording 2026-11-29 at 23.24.18.mp4",
-    "z_images/Screenshot 2026-11-29 at 22.04.12.webp",
-    "z_images/Screenshot 2026-11-28 at 18.11.52.webp",
-    "z_images/Screenshot 2026-11-28 at 17.30.52.webp",
     "z_images/IMG_8786.mp4",
     "z_images/ny-city.mp4",
-    "z_images/4xspeed_261121_720.mp4",
     "Untitled.canvas",
     "damp vision finding canvas.canvas",
     "artists i look up to and why.canvas",
