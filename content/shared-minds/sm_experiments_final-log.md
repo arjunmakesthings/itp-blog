@@ -141,3 +141,10 @@ set up:
 debug view: 
 
 ![[tracking-debug.webp]]
+
+with [[ellen nickles]]: 
+
+![[several-people-08.webp]]
+
+
+![[several-people-16.webp]]
