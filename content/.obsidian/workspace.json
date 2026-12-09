@@ -75,12 +75,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "understanding-networks/un_final.md",
+                "file": "computer-graphics/cg_experiments_week-13.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "un_final"
+              "title": "cg_experiments_week-13"
             }
           },
           {
@@ -202,8 +202,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 254.18838500976562,
-    "collapsed": true
+    "width": 254.18838500976562
   },
   "right": {
     "id": "9cae2ce350fe3f78",
@@ -329,8 +328,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -349,10 +347,18 @@
   },
   "active": "aff9cbc7daddd3fe",
   "lastOpenFiles": [
+    "z_images/Screen Recording 2026-12-08 at 23.43.17.mp4",
+    "understanding-networks/un_experiments_week-6.md",
+    "understanding-networks/un_experiments_week-9.md",
+    "understanding-networks/un_experiments_week-10.md",
+    "understanding-networks/un_experiments_week-7.md",
+    "understanding-networks/un_experiments_week-8.md",
+    "understanding-networks/un_experiments_week-11.md",
+    "understanding-networks/un_class-14.md",
+    "understanding-networks/un_final.md",
     "z_images/arduino esp32 bug report.webp",
     "understanding-networks/index.md",
     "people/seungmin.md",
-    "understanding-networks/un_final.md",
     "people/ben kallus.md",
     "brainwrite_261204.md",
     "understanding-networks/field-trip.md",
@@ -370,13 +376,6 @@
     "z_images/4c536095-184e-4916-82fb-3a96eb384026.jpg",
     "notes from the pollock & krasner exhibit, visit-2.md",
     "prototyping-electronic-devices/ped_final-log.md",
-    "computer-graphics/cg_experiments_week-13.md",
-    "computer-graphics/cg_experiments_week-12.md",
-    "computer-graphics/cg_experiments_week-11.md",
-    "computer-graphics/cg_experiments_week-9.md",
-    "computer-graphics/index.md",
-    "prototyping-electronic-devices/class-11.md",
-    "prototyping-electronic-devices/index.md",
     "z_images/Screen Recording 2026-12-04 at 00.47.02.mp4",
     "z_images/Screen Recording 2026-12-03 at 23.24.33.mp4",
     "z_images/IMG_8812.webp",
@@ -391,7 +390,6 @@
     "z_images/Screenshot 2026-11-29 at 22.04.12.webp",
     "z_images/Screenshot 2026-11-28 at 18.11.52.webp",
     "z_images/Screenshot 2026-11-28 at 17.30.52.webp",
-    "z_images/Screenshot 2026-11-28 at 13.40.24.webp",
     "z_images/IMG_8786.mp4",
     "z_images/ny-city.mp4",
     "z_images/4xspeed_261121_720.mp4",
