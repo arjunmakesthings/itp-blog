@@ -115,3 +115,5 @@ mesh implementation:
 
 ```
 
+found bezier points for a letterform: 
+

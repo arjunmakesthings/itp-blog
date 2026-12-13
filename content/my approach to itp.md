@@ -10,6 +10,11 @@ my approach will keep evolving, as i make my way through the program. this list 
 ---
 # second year: 
 
+# 261213: 
+paraphrased from [[be guided by the intuition]]: 
+
+many people will convince you to give structure to intuition. and they must: because navigating intuition is lonely, murky & difficult. but if you're confident, and have faith in the inexplicable force that constantly pulls you: simply be pulled.
+
 # 260909: 
 thesis is big for some (like [[nasif]] says), and isn't for others. a lot of it is striking balance between what gets more priority than others (and therefore the quality of work in a class must suffer). 
 
