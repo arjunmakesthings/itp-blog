@@ -45,6 +45,10 @@ with dan shiffman:
 
 send autonomous agent definition to dan shiffman — differences between wiki and his definitions
 
+stuff to do: 
+
+- https://itp.nyu.edu/opportunities/2026/11/02/call-core-residency-program-at-the-glassell-school-of-art/
+- https://itp.nyu.edu/opportunities/2026/12/07/call-submissions-open-for-2027-atmi-national-conference/
 
 
 ---
