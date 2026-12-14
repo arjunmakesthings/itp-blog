@@ -114,11 +114,20 @@ did some adventurous re-soldering of all joins on the panel.
 ---
 
 # 2612: 
-[[prisha]] & i stopped working together, and i temporarily abandoned the project. then, got back to it, and asked [[aram]] for some fabrication advice. 
+[[prisha]] & i stopped working together, and the project was temporarily abandoned. then, i decided to get back to it, because i needed to complete it, show & document it; so, asked [[aram]] for help. 
 
-added wheels, side panels, pegs to hang things on the sides ([[aram]] made the file), and printed labels with the help of [[cathy]] at the design-lab. 
+he helped me think through the fabrication, and we added wheels, side panels, pegs to hang things on the sides, handles to move it, and printed labels with the help of [[cathy]] at the design-lab. 
 
 ![[front.webp|658]]
+
+
+![[built-by.webp]]
+
+
+![[handle & labels.webp]]
+
+
+![[pegs.webp]]
 
 made many more circuits that were chainable.
 

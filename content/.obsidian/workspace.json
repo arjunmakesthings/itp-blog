@@ -160,7 +160,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 254.18838500976562
+    "width": 254.18838500976562,
+    "collapsed": true
   },
   "right": {
     "id": "9cae2ce350fe3f78",
@@ -306,6 +307,9 @@
   },
   "active": "27c76d567453d8f0",
   "lastOpenFiles": [
+    "z_images/pegs.webp",
+    "z_images/handle & labels.webp",
+    "z_images/built-by.webp",
     "z_images/clock + osci_separate_2612-1.webp",
     "z_images/osci_gated_2612-1.webp",
     "z_images/clock-circuit_2612-1.webp",
@@ -314,10 +318,8 @@
     "z_images/image-24.png",
     "z_images/image-23.png",
     "z_images/clock-circuit_2612.png",
-    "z_images/IMG_8847.webp",
     "people/craig.md",
     "analog synth build.md",
-    "z_images/front.webp",
     "sound-studio/ss_final-log.md",
     "to do.md",
     "thesis/when you reach a checkpoint.md",
@@ -334,7 +336,6 @@
     "intro-to-computational-media/a pretty definition of wonder.md",
     "z_images/IMG_8848.mp4",
     "feeling stupid.md",
-    "z_images/Screenshot 2026-12-11 at 20.15.25.webp",
     "computer-graphics/cg_experiments_week-13.md",
     "computer-graphics/index.md",
     "shared-minds/sm_experiments_final-log.md",
