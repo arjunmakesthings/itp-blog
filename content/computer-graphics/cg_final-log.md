@@ -302,3 +302,7 @@ code:
 
 ```
 
+some interesting texture: 
+
+![[Screenshot 2026-12-14 at 11.17.00.webp]]
+

@@ -40,65 +40,35 @@
             }
           },
           {
-            "id": "1a0ea2cc40dbf0a0",
+            "id": "8bea4ac66dbdbb98",
             "type": "leaf",
-            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "musical-connections/mc_work-log.md",
+                "file": "computer-graphics/cg_experiments_week-13.md",
                 "mode": "source",
                 "source": false
               },
-              "pinned": true,
               "icon": "lucide-file",
-              "title": "mc_work-log"
+              "title": "cg_experiments_week-13"
             }
           },
           {
-            "id": "a998f5b9d822a49d",
+            "id": "78856f11e017a759",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "oh, these vectors..md",
+                "file": "operating on crumbs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "oh, these vectors."
-            }
-          },
-          {
-            "id": "70d5c1d9895f9006",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "thesis/when you reach a checkpoint.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "when you reach a checkpoint"
-            }
-          },
-          {
-            "id": "27c76d567453d8f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "analog synth build.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "analog synth build"
+              "title": "operating on crumbs"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -120,7 +90,7 @@
                 "sortOrder": "byCreatedTime",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": "analog"
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -305,8 +275,20 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "27c76d567453d8f0",
+  "active": "78856f11e017a759",
   "lastOpenFiles": [
+    "operating on crumbs.md",
+    "musical-connections/mc_work-log.md",
+    "artist material drafts.md",
+    "computer-graphics/cg_final-log.md",
+    "z_images/Screenshot 2026-12-14 at 11.17.00.webp",
+    "computer-graphics/cg_experiments_week-13.md",
+    "thesis/thesis_to-do.md",
+    "to do.md",
+    "oh, these vectors..md",
+    "thesis/when you reach a checkpoint.md",
+    "analog synth build.md",
+    "sound-studio/ss_final-log.md",
     "z_images/pegs.webp",
     "z_images/handle & labels.webp",
     "z_images/built-by.webp",
@@ -316,34 +298,22 @@
     "z_images/osci_gated_2612.png",
     "z_images/clock + osci_separate_2612.png",
     "z_images/image-24.png",
-    "z_images/image-23.png",
-    "z_images/clock-circuit_2612.png",
     "people/craig.md",
-    "analog synth build.md",
-    "sound-studio/ss_final-log.md",
-    "to do.md",
-    "thesis/when you reach a checkpoint.md",
     "you & i are just vectors.md",
     "thesis/be guided by the intuition.md",
     "brainwrite_261204.md",
     "articulating a kind of loneliness.md",
     "reflections from mimi's movement lab.md",
-    "oh, these vectors..md",
-    "computer-graphics/cg_final-log.md",
     "my approach to itp.md",
     "intro-to-computational-media/mimi's letter to class.md",
     "intro-to-computational-media/icm_class-11.md",
     "intro-to-computational-media/a pretty definition of wonder.md",
     "z_images/IMG_8848.mp4",
     "feeling stupid.md",
-    "computer-graphics/cg_experiments_week-13.md",
     "computer-graphics/index.md",
     "shared-minds/sm_experiments_final-log.md",
     "shared-minds/index.md",
     "people/ellen nickles.md",
-    "shared-minds/sm_class-1.md",
-    "musical-connections/mc_work-log.md",
-    "understanding-networks/index.md",
     "z_images/Screen Recording 2026-12-08 at 23.43.17.mp4",
     "z_images/IMG_8837.mp4",
     "z_images/Screen Recording 2026-12-04 at 00.47.02.mp4",
