@@ -310,3 +310,104 @@ samples:
 
 ![[Screen Recording 2026-12-16 at 13.42.02.mp4]]
 
+interesting trick: 
+
+![[Screenshot 2026-12-16 at 13.52.54.webp]]
+
+``` js
+              m.push();
+                m.move(posi.x, posi.y, posi.z);
+                //m.scale(size);
+                //m.scale(0.02);
+                //m.scale(0.6);
+                //m.scale(map(Math.sin(t + time), -1. , 1., 0.0001, 0.009));
+                const sc = 0.02
+                m.scale(sc, sc, 1.4);
+                //m.scale(t % 0.04);
+                //m.scale(Math.sin(t)*0.002);
+                m.draw(shp);
+              m.pop();
+
+```
+
+texture:
+
+![[Screenshot 2026-12-16 at 14.00.45.webp]]
+
+more experiments: 
+
+![[Screenshot 2026-12-16 at 13.52.31.webp]]
+
+![[Screenshot 2026-12-16 at 14.09.09.webp]]
+
+render as spheres but with 4 segments: 
+
+![[Screen Recording 2026-12-16 at 14.11.44.mp4]]
+
+![[Screenshot 2026-12-16 at 14.10.03.webp]]
+
+
+nicer lighting: 
+
+![[Screenshot 2026-12-16 at 14.32.28.webp]]
+
+other material: 
+
+![[Screenshot 2026-12-16 at 14.34.59.webp]]
+
+calculation done like so:
+
+``` js
+
+          vec3 p = vec3(v_pos.xy, -v_pos.z); //undo z flip, to match normals.
+
+          for (int i = 0; i < NUM_LIGHTS * 3; i += 3) {
+            vec3 l_pos = vec3(u_lights[i], u_lights[i+1], u_lights[i+2]);
+            vec3 to_l = l_pos - p;
+            float d = length(to_l);
+            vec3 l_dir = to_l / d;
+            float falloff = 1. / (1. + 0. * d * d);
+
+            float sim = dot(n, l_dir);
+            vec3 ref  = 2. * sim * n - l_dir;
+            light += (u_amb * u_diff * max(0., sim) + u_spec.rgb * pow(max(0., dot(ref, v)), u_spec.w)) * falloff;
+          }
+
+```
+
+shape fill using implicit fill from class: 
+
+![[Screenshot 2026-12-16 at 15.09.28.webp]]
+
+compositionally interesting: 
+
+![[Screenshot 2026-12-16 at 15.22.27.webp]]
+
+texture:
+
+![[Screenshot 2026-12-16 at 15.27.37.webp]]
+
+code: 
+
+``` js
+              const bumps = 2;
+
+              m.push();
+                m.move(posi.x, posi.y, posi.z);
+                //m.scale(size);
+                //m.scale(0.02);
+                //m.scale(0.6);
+                //m.scale(map(Math.sin(t * time), -1. , 1., 0.0001, 0.009));
+                let k = 0.5 - 0.5 * Math.cos(t * bumps * 2 * Math.PI);
+
+                //m.scale(map(Math.sin(t), -1. ,1., 0.002, 0.09));
+                m.scale(map(k, 0, 1, 0.0009, 0.02));
+                //m.scale(t % 0.04);
+                //m.scale(Math.sin(t)*0.002);
+                m.draw(shp, Material.red_plastic);
+              m.pop();
+            }
+          }
+
+```
+
