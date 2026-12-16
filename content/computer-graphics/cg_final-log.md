@@ -306,3 +306,7 @@ some interesting texture:
 
 ![[Screenshot 2026-12-14 at 11.17.00.webp]]
 
+samples: 
+
+![[Screen Recording 2026-12-16 at 13.42.02.mp4]]
+
