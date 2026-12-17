@@ -334,18 +334,19 @@ texture:
 
 ![[Screenshot 2026-12-16 at 14.00.45.webp]]
 
+variation: 
+
+![[Screenshot 2026-12-16 at 17.11.27.webp]]
 more experiments: 
 
 ![[Screenshot 2026-12-16 at 13.52.31.webp]]
 
 ![[Screenshot 2026-12-16 at 14.09.09.webp]]
-
 render as spheres but with 4 segments: 
 
 ![[Screen Recording 2026-12-16 at 14.11.44.mp4]]
 
 ![[Screenshot 2026-12-16 at 14.10.03.webp]]
-
 
 nicer lighting: 
 
@@ -386,7 +387,6 @@ compositionally interesting:
 texture:
 
 ![[Screenshot 2026-12-16 at 15.27.37.webp]]
-
 code: 
 
 ``` js
@@ -410,4 +410,5 @@ code:
           }
 
 ```
+
 

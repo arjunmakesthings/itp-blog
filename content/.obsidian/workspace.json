@@ -66,9 +66,23 @@
               "icon": "lucide-file",
               "title": "cg_final-log"
             }
+          },
+          {
+            "id": "0e0734470bdbe594",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "computer-graphics/cg_final-log.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cg_final-log"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -130,8 +144,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 254.18838500976562,
-    "collapsed": true
+    "width": 254.18838500976562
   },
   "right": {
     "id": "9cae2ce350fe3f78",
@@ -275,8 +288,11 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "78856f11e017a759",
+  "active": "0e0734470bdbe594",
   "lastOpenFiles": [
+    "computer-graphics/index.md",
+    "computer-graphics/cg_final-log.md",
+    "z_images/Screenshot 2026-12-16 at 17.11.27.webp",
     "z_images/Screenshot 2026-12-16 at 15.27.37.webp",
     "z_images/Screenshot 2026-12-16 at 15.22.27.webp",
     "z_images/Screenshot 2026-12-16 at 15.09.28.webp",
@@ -287,14 +303,11 @@
     "z_images/Screen Recording 2026-12-16 at 14.11.44.mp4",
     "z_images/Screenshot 2026-12-16 at 13.52.31.webp",
     "z_images/Screenshot 2026-12-16 at 14.00.45.webp",
-    "z_images/Screenshot 2026-12-16 at 13.52.54.webp",
     "z_images/Screen Recording 2026-12-16 at 13.42.02.mp4",
     "operating on crumbs.md",
     "articulating a kind of loneliness.md",
     "musical-connections/mc_work-log.md",
     "artist material drafts.md",
-    "computer-graphics/cg_final-log.md",
-    "z_images/Screenshot 2026-12-14 at 11.17.00.webp",
     "computer-graphics/cg_experiments_week-13.md",
     "thesis/thesis_to-do.md",
     "to do.md",
@@ -313,7 +326,6 @@
     "intro-to-computational-media/a pretty definition of wonder.md",
     "z_images/IMG_8848.mp4",
     "feeling stupid.md",
-    "computer-graphics/index.md",
     "shared-minds/sm_experiments_final-log.md",
     "shared-minds/index.md",
     "z_images/Screen Recording 2026-12-08 at 23.43.17.mp4",
