@@ -1,0 +1,1 @@
+small design studio in india; doing social-design at scale. briefly worked there in 2024.
