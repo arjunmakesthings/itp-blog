@@ -85,3 +85,22 @@ https://en.wikipedia.org/wiki/Continuous_spatial_automaton
 
 > Unlike a cellular automaton, which has a discrete grid of states, a continuous spatial automaton has a continuum of locations in one or more dimensions.
 
+---
+
+from [[daniel shiffman]]: 
+
+lenia: 
+- https://www.youtube.com/watch?v=G5P8eu6gUSo
+- https://chakazul.github.io/lenia.html
+
+---
+
+from [[jasmine]]:
+
+- utomata: https://legacy.utomata.net/lib/
+- laboratory of babel: https://labofbabel.org/home
+
+---
+
+
+
