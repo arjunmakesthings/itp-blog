@@ -6,6 +6,23 @@ tags:
 noteOrder: "280"
 draft: "false"
 ---
+
+after watching on-becoming lectures that [[tanika]] kindly shared with me:
+
+full cv: https://arjunmakesthings.github.io/cv.html
+artist resume: https://arjunmakesthings.github.io/artist-resume.html
+
+# bio:
+
+arjun is an indian artist & researcher based in new york. his work studies the emergent behavior of complex systems, as a way to reify, understand & articulate the experiences of being human. using electricity & code, he produces programmatic systems of expression that have been exhibited & presented across india & the united-states.
+
+currently on a near-full scholarship at the interactive-telecommunications-programme at nyu, arjun has also spoken & taught at various design schools across india & the united-states.
+
+
+
+---
+# old stuff (before 2612):
+
 made after [[tanika's talk on applying for open calls]]. working note for developing the following: 
 
 - Demographic Information that identifies potential candidates for the institution and its

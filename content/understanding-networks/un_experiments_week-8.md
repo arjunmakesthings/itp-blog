@@ -265,6 +265,14 @@ photos of people trying to find it:
 
 ![[IMG_8729.webp|376]]
 
+[[kezia]]: 
+
+![[IMG_8746.webp|379]]
+
+![[IMG_8756.webp|378]]
+
+
+
 winners: 
 
 ![[Screenshot 2026-11-10 at 15.15.36.webp]]

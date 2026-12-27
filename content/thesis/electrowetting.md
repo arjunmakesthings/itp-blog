@@ -200,3 +200,30 @@ video at 4x speed:
 
 ---
 
+# 2612: 
+
+[[pedro]] had recommended mg chemicals toning solution (or liquid tin) to prevent copper from oxidizing. 
+
+for parafilm, from udayan's paper, paraphrased by claude: 
+
+> draw on it before you stretch. parafilm's volume stays roughly constant, so the thickness drops by however much the area grows:
+>
+> thickness ≈ 130 μm ÷ (new area ÷ old area)
+>
+> to reach ~40 μm, you need about 3.25x the area.
+>
+> draw a 10 x 10 mm square in the middle of the parafilm with a fine marker.
+> stretch slowly and evenly, ideally in both directions.
+> stop when the square measures about 18 x 18 mm. if you only pull one way, multiply the two sides: you want about 325 mm².
+>
+> measure it after you let the film relax a little, or once it's held on a frame or the board, since it springs back a bit.
+>
+> what it should feel like: it resists at first, then gives and stretches more easily. that's the yield point. past it, the film mostly stays stretched when you ease off. yielding alone doesn't mean you've hit 40 μm, though, so trust the square over the feel.
+>
+> signs you've gone too far: one patch turns much clearer or thinner than the rest, or you see streaks or pinholes. discard that piece, because a thin spot is where 250v will break through.
+>
+> to double-check the thickness: cut equal-sized pieces of stretched and unstretched film and weigh them. the stretched one should weigh about 30% as much. calipers also work if you fold it into 8 layers (about 0.32 mm total), but press lightly because parafilm squashes.
+>
+> you don't need exactly 40 μm. 50 μm only needs about 12% more voltage, so for your first try, an even, hole-free 50 is better than a patchy 40. a square of about 16 x 16 mm gets you there.
+
+
