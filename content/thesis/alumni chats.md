@@ -26,6 +26,7 @@ from [[zoe cohen]]:
 - we had a lovely conversation about intuition vs having to justify it. she said something very helpful: 
 	- ==don't try to speak for other people's experiences. communicate it with a personal lens== or personally witness. 
 	- connect that observation with other people's experience -> oh yes, this is what it feels like to me. 
+- email: zrc235@nyu.edu
 
 with [[james schultz]]: 
 - might be a lot to make two builds. ==making 1 is different than 50==.

@@ -12,3 +12,8 @@ draft: "false"
 i was not able to get my points across as well as i would have liked to. it also ==showed me that i was too much in my head, and unable to communicate with other people about this thing that i'm interested in.==
 
 wrote [[taking stock]] afterwards. 
+
+---
+
+- define what emergence & complex systems mean. aram points this out: https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square (crumbles over time). 
+- heider simmel simulation: https://www.youtube.com/watch?v=g7kLjozLiyM
