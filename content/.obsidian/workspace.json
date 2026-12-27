@@ -25,26 +25,8 @@
               "icon": "lucide-file",
               "title": "thesis-log"
             }
-          },
-          {
-            "id": "030fbe9cf925360a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "thesis/here we go again.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "here we go again"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -91,7 +73,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:reminders",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,8 +84,7 @@
               "title": "Search"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -139,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "thesis/here we go again.md",
+                "file": "thesis/thesis-log.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -252,8 +233,10 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "030fbe9cf925360a",
+  "active": "8e3a9f228591fb79",
   "lastOpenFiles": [
+    "deep breaths.md",
+    "propranolol.md",
     "thesis/thesis-log.md",
     "thesis/here we go again.md",
     "thesis/index.md",
@@ -282,8 +265,6 @@
     "applications/essay writing.md",
     "applications/applications_experiment.md",
     "z_images/Screenshot 2026-02-20 at 18.46.06.webp",
-    "itp-winter-show 2026.md",
-    "third-semester reflections.md",
     "z_images/88688.webp",
     "z_images/88605.webp",
     "z_images/IMG_8893.webp",
