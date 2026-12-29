@@ -200,7 +200,7 @@ video at 4x speed:
 
 ---
 
-# 2612: 
+# 261226: 
 
 [[pedro]] had recommended mg chemicals toning solution (or liquid tin) to prevent copper from oxidizing. 
 
@@ -225,5 +225,29 @@ for parafilm, from udayan's paper, paraphrased by claude:
 > to double-check the thickness: cut equal-sized pieces of stretched and unstretched film and weigh them. the stretched one should weigh about 30% as much. calipers also work if you fold it into 8 layers (about 0.32 mm total), but press lightly because parafilm squashes.
 >
 > you don't need exactly 40 μm. 50 μm only needs about 12% more voltage, so for your first try, an even, hole-free 50 is better than a patchy 40. a square of about 16 x 16 mm gets you there.
+
+[[jeremy]] was kind enough to gift me three 'cartridges' from gaudi labs' electrowetting build, so that i could use it / understand their construction. 
+
+when i studied their construction, it felt like genius. they made a two-layer gap (2mm apart), between a copper substrate (with dielectric) & conductive ito glass. on the sides they had reservoirs. very neat design. 
+
+i took one apart, and decided to use their electrodes for my build. i want to make a stable 5x5 build that i can test things on, before i send a big one out for fabrication. 
+
+![[IMG_8905.webp|412]]
+
+to remove the dielectric coating (ptfe film), i heated it so that the adhesive could come off easily, and then sanded it all off (before cleaning it with isopropyl alcohol). i think they had gold-plated electrodes, which i have now taken off. 
+
+---
+
+# 261228:
+
+made the pcb. was careful to do so in a disciplined fashion, so that i could reuse things in the future. 
+
+![[Screenshot 2026-12-28 at 16.29.49.webp]]
+the toughest part was routing — how do i route all of these components, in such a way that i can mill this on the bantam? i had to be generous with sizes (all components are through-hole) & spacing (the smallest bit i can use is 1/64") on a maximum double sided board. 
+
+tried an auto-routing plugin which was a mess. 
+
+![[Screenshot 2026-12-28 at 15.41.15.webp]]
+[[kezia]] recommended trying claude for the routing. tried that. 
 
 

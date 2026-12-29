@@ -25,8 +25,43 @@
               "icon": "lucide-file",
               "title": "thesis-log"
             }
+          },
+          {
+            "id": "111def5ef825e25c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "thesis/electrowetting.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "electrowetting"
+            }
+          },
+          {
+            "id": "2f79e52168dac142",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "prototyping-electronic-devices/index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -48,7 +83,7 @@
                 "sortOrder": "byCreatedTime",
                 "autoReveal": false,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "jerem"
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -233,11 +268,17 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "8e3a9f228591fb79",
+  "active": "2f79e52168dac142",
   "lastOpenFiles": [
+    "thesis/electrowetting.md",
+    "z_images/Screenshot 2026-12-28 at 16.29.49.webp",
+    "z_images/IMG_8905.webp",
+    "people/jeremy.md",
+    "the day you feel confident about fabrication.md",
+    "z_images/Screenshot 2026-12-28 at 15.41.15.webp",
+    "thesis/thesis-log.md",
     "deep breaths.md",
     "propranolol.md",
-    "thesis/thesis-log.md",
     "thesis/here we go again.md",
     "thesis/index.md",
     "thesis/thesis_to-do.md",
@@ -251,7 +292,6 @@
     "z_images/IMG_8756.webp",
     "understanding-networks/un_experiments_week-6.md",
     "understanding-networks/un_experiments_week-7.md",
-    "thesis/electrowetting.md",
     "artist material drafts.md",
     "notes from johanna drucker's aesthetics to aesthesis.md",
     "burial.md",
@@ -260,18 +300,12 @@
     "thesis/perception of emergence research.md",
     "recurse-center/emergence work.md",
     "people/jasmine.md",
-    "shared-minds/index.md",
     "z_images/essay.pdf",
-    "applications/essay writing.md",
-    "applications/applications_experiment.md",
     "z_images/Screenshot 2026-02-20 at 18.46.06.webp",
     "z_images/88688.webp",
     "z_images/88605.webp",
     "z_images/IMG_8893.webp",
     "z_images/IMG_8886.webp",
-    "z_images/IMG_8878.webp",
-    "z_images/IMG_8873.webp",
-    "z_images/synth-wall-1.webp",
     "z_images/Screen Recording 2026-12-16 at 14.11.44.mp4",
     "z_images/Screen Recording 2026-12-16 at 13.42.02.mp4",
     "z_images/IMG_8848.mp4",
