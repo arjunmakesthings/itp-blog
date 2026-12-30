@@ -241,12 +241,10 @@ to remove the dielectric coating (ptfe film), i heated it so that the adhesive c
 # 261228:
 
 made the pcb. was careful to do so in a disciplined fashion, so that i could reuse things in the future. 
-
 ![[Screenshot 2026-12-28 at 16.29.49.webp]]
 the toughest part was routing — how do i route all of these components, in such a way that i can mill this on the bantam? i had to be generous with sizes (all components are through-hole) & spacing (the smallest bit i can use is 1/64") on a maximum double sided board. 
 
 tried an auto-routing plugin which was a mess. 
-
 ![[Screenshot 2026-12-28 at 15.41.15.webp]]
 [[kezia]] recommended trying claude for the routing. tried that. 
 

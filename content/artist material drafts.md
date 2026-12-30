@@ -14,9 +14,17 @@ artist resume: https://arjunmakesthings.github.io/artist-resume.html
 
 # bio:
 
+arjun is an indian artist & researcher based in new-york. his work studies emergence in complex 
+
 arjun is an indian artist & researcher based in new york. his work studies the emergent behavior of complex systems, as a way to reify, understand & articulate the experiences of being human. using electricity & code, he produces programmatic systems of expression that have been exhibited & presented across india & the united-states.
 
 currently on a near-full scholarship at the interactive-telecommunications-programme at nyu, arjun has also spoken & taught at various design schools across india & the united-states.
+
+---
+
+# statement:
+
+
 
 
 
