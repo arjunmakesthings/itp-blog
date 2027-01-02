@@ -10,6 +10,9 @@ my approach will keep evolving, as i make my way through the program. this list 
 ---
 # second year: 
 
+# 260101: 
+can you make with love, and not pain?
+
 # 261213: 
 paraphrased from [[be guided by the intuition]]: 
 

@@ -25,60 +25,8 @@
               "icon": "lucide-file",
               "title": "thesis-log"
             }
-          },
-          {
-            "id": "111def5ef825e25c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "artist material drafts.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "artist material drafts"
-            }
-          },
-          {
-            "id": "1a3651c51f5bad13",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "mirror.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "mirror"
-            }
-          },
-          {
-            "id": "2f79e52168dac142",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "prototyping-electronic-devices/index.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -140,8 +88,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 254.18838500976562,
-    "collapsed": true
+    "width": 254.18838500976562
   },
   "right": {
     "id": "9cae2ce350fe3f78",
@@ -285,13 +232,19 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "1a3651c51f5bad13",
+  "active": "8e3a9f228591fb79",
   "lastOpenFiles": [
     "artist material drafts.md",
-    "mirror.md",
     "the day you feel confident about fabrication.md",
-    "thesis/electrowetting.md",
+    "love & work.md",
+    "my approach to itp.md",
+    "the cost of ambition.md",
+    "on love.md",
+    "people/suman.md",
+    "people/shyam.md",
+    "mirror.md",
     "prototyping-electronic-devices/index.md",
+    "thesis/electrowetting.md",
     "z_images/Screenshot 2026-12-28 at 16.29.49.webp",
     "z_images/IMG_8905.webp",
     "people/jeremy.md",
@@ -312,12 +265,6 @@
     "z_images/IMG_8756.webp",
     "understanding-networks/un_experiments_week-6.md",
     "understanding-networks/un_experiments_week-7.md",
-    "notes from johanna drucker's aesthetics to aesthesis.md",
-    "burial.md",
-    "thesis/automata research.md",
-    "people/johanna drucker.md",
-    "thesis/perception of emergence research.md",
-    "recurse-center/emergence work.md",
     "z_images/essay.pdf",
     "z_images/Screenshot 2026-02-20 at 18.46.06.webp",
     "z_images/88688.webp",
